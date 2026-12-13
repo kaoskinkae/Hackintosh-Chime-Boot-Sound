@@ -1,5 +1,9 @@
 # Hackintosh Chime Boot Sound (Carillon)
 
+> **Original work and credits**
+>
+> **Nicoswd** created the Carillon executable and launch daemon distributed as `nicoswd-Carillon.zip`. This guide covers installation and removal of that package.
+
 ![Screenshot](https://github.com/user-attachments/assets/dac8358c-245e-4f8d-92c7-068e7c4acb10)
 
 **Carillon** is an open-source macOS utility that brings the classic Mac startup chime to Hackintosh systems via a background `LaunchDaemon` service.
@@ -30,6 +34,7 @@ sudo rm -f /usr/local/bin/Carillon
 sudo rm -f /Library/LaunchDaemons/com.nicoswd.Carillon.plist
 ```
 
-## Notes & Credits
+## Notes
 * OpenCore users can alternatively use `AudioDxe.efi`.
-* Created by **Nicoswd** (`Nicoswd-Carillon`).
+
+[Verify the ZIP checksum](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#hackintosh-chime-boot-sound) · [Creator directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)
