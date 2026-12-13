@@ -6,7 +6,7 @@
 
 ## Installation
 
-Check that your package contains the **Carillon executable** and **com.nicoswd.Carillon.plist**. For the AIFF-based setup, see [Carillon for Sonoma and Sequoia](https://github.com/kaoskinkae/carillon-Sequoia-).
+Open [nicoswd-Carillon.zip (v1.1b)](https://github.com/kaoskinkae/Hackintosh-Chime-Boot-Sound/releases/tag/v1.1b). Check that your package contains the **Carillon executable** and **com.nicoswd.Carillon.plist**. For the AIFF-based setup, see [Carillon for Sonoma and Sequoia](https://github.com/kaoskinkae/carillon-Sequoia-).
 
 1. Inspect the daemon configuration with `plutil -p com.nicoswd.Carillon.plist`. Confirm that it points to the executable below and that you trust its source.
 2. In Finder, use **Go → Go to Folder** to copy `Carillon` to `/usr/local/bin/` and the plist to `/Library/LaunchDaemons/`. Preserve any existing files before replacing them.
